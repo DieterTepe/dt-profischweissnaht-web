@@ -43,6 +43,7 @@
       "description": "Verifique soldas de filete e de topo conforme EN 1993-1-8 (Eurocode 3): geometria do cordão em escala e memória de cálculo. Teste grátis.",
       "inLanguage": "pt-BR",
       "primaryImageOfPage": "https://dt-profidreieck.de/Schweissnaht_Daten/bilder/schweissnaht-start.jpg",
+      "dateModified": "2026-12-07",
       "isPartOf": {
         "@type": "WebSite",
         "name": "DT-ProfiTools",
@@ -99,6 +100,73 @@
       "featureList": [
         "Exemplo: tubo redondo sob torção – solda de filete circular conforme EN 1993-1-8",
         "Refaça o exemplo você mesmo"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dietertepe.github.io/dt-profischweissnaht-web/pt/#faq",
+      "url": "https://dietertepe.github.io/dt-profischweissnaht-web/pt/",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://dietertepe.github.io/dt-profischweissnaht-web/pt/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qual norma o DT-ProfiSchweissnaht usa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A EN 1993-1-8 (Eurocode 3) e os métodos clássicos da engenharia mecânica; o controle térmico segue a EN 1011-2."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais soldas são suportadas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Soldas de filete e de topo com os respectivos chanfros; a geometria do cordão é desenhada em escala."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso calcular a solda de um tubo sob torção?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Para tubos redondos, o programa verifica o cordão circular com o momento polar de inércia e procura a tensão máxima em 72 pontos ao longo do cordão. Um exemplo pronto (tubo redondo 114,3 × 6 mm, torção 9 kNm) pode ser carregado diretamente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que o programa não verifica?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O programa lista explicitamente o que não verifica – por exemplo, verificações fora da própria solda."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que a versão de teste faz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Calcula tudo. Apenas as saídas ficam bloqueadas: salvar, abrir, imprimir e o relatório Word. Pode ser compartilhada à vontade."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Preciso instalar algo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. A versão de teste roda direto no navegador, sem cadastro e sem instalação."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O programa funciona offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Todos os cálculos rodam no seu dispositivo; nenhum dado é enviado a servidores."
+          }
+        }
       ]
     }
   ]

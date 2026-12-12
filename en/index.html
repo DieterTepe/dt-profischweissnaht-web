@@ -43,6 +43,7 @@
       "description": "Calculate weld stress and weld strength online: fillet and butt welds to EN 1993-1-8, tubes under torsion, formulas step by step. Free trial in your browser.",
       "inLanguage": "en",
       "primaryImageOfPage": "https://dt-profidreieck.de/Schweissnaht_Daten/bilder/schweissnaht-start.jpg",
+      "dateModified": "2026-12-07",
       "isPartOf": {
         "@type": "WebSite",
         "name": "DT-ProfiTools",
@@ -100,6 +101,89 @@
         "Weld stress formula – how weld stress is calculated",
         "Circular weld strength calculation: round tube under torsion (EN 1993-1-8)",
         "Recalculate the example yourself"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dietertepe.github.io/dt-profischweissnaht-web/en/#faq",
+      "url": "https://dietertepe.github.io/dt-profischweissnaht-web/en/",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://dietertepe.github.io/dt-profischweissnaht-web/en/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I calculate weld stress?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Divide the force by the effective throat area (throat thickness a × weld length l). For EN 1993-1-8 the stress components are combined into an equivalent stress and compared with fu / (βw · γM2); DT-ProfiSchweissnaht shows every step with formula and values."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I calculate aluminium welds?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. DT-ProfiSchweissnaht covers EN AW-5083, EN AW-6060 and EN AW-6082 with filler metals 5356 and 4043A to EN 1999-1-1. The weld is checked against the weld metal strength fw (aluminium has no βw), and the softening of the heat-affected zone (ρhaz) is shown – without it, aluminium welds come out far too favourable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I calculate a tube weld under torsion?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. For round tubes the program checks the circular weld all round using the polar moment of area and searches for the maximum stress at 72 points along the weld. A ready-made example (round tube 114.3 × 6 mm, torque 9 kNm) can be loaded directly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which standard does DT-ProfiSchweissnaht use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EN 1993-1-8 (Eurocode 3) and the classic methods of mechanical engineering; heat control to EN 1011-2."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which welds are supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fillet welds and butt welds with the matching weld preparations; the weld layout is drawn to scale."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the program not check?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The program lists explicitly what it does not check – for example verifications outside the weld itself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the free version do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It calculates everything. Only outputs are locked: save, open, print and the Word report. It may be passed on freely."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to install anything?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The free version runs directly in the browser, without sign-up or installation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the program work offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. All calculations run on your own device; no data is sent to any server."
+          }
+        }
       ]
     }
   ]
