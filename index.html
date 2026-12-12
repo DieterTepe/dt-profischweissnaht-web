@@ -43,6 +43,7 @@
       "description": "Schweißnaht nach EN 1993-1-8 online berechnen: Kehl- und Stumpfnähte, maßstäbliches Nahtbild, Rechenweg mit Quellen. Gratis im Browser testen.",
       "inLanguage": "de",
       "primaryImageOfPage": "https://dt-profidreieck.de/Schweissnaht_Daten/bilder/schweissnaht-start.jpg",
+      "dateModified": "2026-12-07",
       "isPartOf": {
         "@type": "WebSite",
         "name": "DT-ProfiTools",
@@ -99,6 +100,73 @@
       "featureList": [
         "Beispiel: Rundrohr unter Torsion – Kreisnaht nach EN 1993-1-8",
         "So rechnen Sie das Beispiel selbst nach"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dietertepe.github.io/dt-profischweissnaht-web/#faq",
+      "url": "https://dietertepe.github.io/dt-profischweissnaht-web/",
+      "inLanguage": "de",
+      "isPartOf": {
+        "@id": "https://dietertepe.github.io/dt-profischweissnaht-web/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Nach welcher Norm rechnet DT-ProfiSchweissnaht?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nach EN 1993-1-8 (Eurocode 3) sowie nach den klassischen Ansätzen des Maschinenbaus; die Wärmeführung nach EN 1011-2."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welche Nähte werden unterstützt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kehlnähte und Stumpfnähte mit den zugehörigen Nahtvorbereitungen; das Nahtbild wird maßstäblich gezeichnet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich eine Rohrnaht unter Torsion berechnen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Für Rundrohre rechnet das Programm die umlaufende Kreisnaht mit dem polaren Flächenmoment und sucht das Spannungsmaximum an 72 Punkten entlang der Naht. Ein fertiges Beispiel (Rundrohr 114,3 × 6 mm, Torsion 9 kNm) lässt sich direkt laden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was prüft das Programm nicht?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Das Programm listet an mehreren Stellen ausdrücklich auf, was es nicht prüft – zum Beispiel Nachweise außerhalb der Naht selbst."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was kann die Testversion?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sie rechnet in vollem Umfang. Gesperrt sind nur die Ausgaben: Speichern, Öffnen, Drucken und der Word-Bericht. Sie darf weitergegeben werden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Muss ich etwas installieren?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Die Testversion läuft direkt im Browser, ohne Anmeldung und ohne Installation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funktioniert das Programm offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Alle Berechnungen laufen auf dem eigenen Gerät; es werden keine Daten an Server übertragen."
+          }
+        }
       ]
     }
   ]
